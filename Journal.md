@@ -4,5 +4,8 @@
 
 ### June 6th
 - decided to try implementing the text recognition directly in Swift for easier integration into the app
-- downloading Xcode and trying a tutorial on Tesseract OCR for iOS (https://www.raywenderlich.com/163445/tesseract-ocr-tutorial-ios)
+- downloaded Xcode and tried a tutorial on Tesseract OCR for iOS (https://www.raywenderlich.com/163445/tesseract-ocr-tutorial-ios)
+- OCR engine from tutorial works well for clear images but not well for blurry images
+- tried tuning engine parameters for better text recognition (black and white vs. grayscale)
 
+TODO: look through tesseract docs to find ways to improve accuracy of text recognition
