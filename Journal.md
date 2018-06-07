@@ -9,3 +9,9 @@
 - tried tuning engine parameters for better text recognition (black and white vs. grayscale)
 
 TODO: look through tesseract docs to find ways to improve accuracy of text recognition
+
+### June 7th
+- no fine tuning of tesseract engine seemed to improve recognition accuracy (tried segmentation parameters, white-listing characters, and alternating between applying a grayscale or bw filter)
+- some tutorials recommend doing image preprocessing before passing the image to tesseract
+- integrated GPUImage framework into the project which comes with 125 image filters
+- the **AdaptiveThreshold** filter produced more accurate results
