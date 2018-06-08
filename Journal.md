@@ -18,3 +18,7 @@ TODO: look through tesseract docs to find ways to improve accuracy of text recog
 
 TODO: more image-processing? (dealing with skew or stretch), testing accuracy with many images, text parsing 
 
+### June 8th
+- altered a tutorial to use the Google Cloud Vision API (makes a JSON request)
+- results are highly accurate, even for skewed ingredient lists 
+
