@@ -22,3 +22,7 @@ TODO: more image-processing? (dealing with skew or stretch), testing accuracy wi
 - altered a tutorial to use the Google Cloud Vision API (makes a JSON request)
 - results are highly accurate, even for skewed ingredient lists 
 
+### June 11th
+- created basic app with photo taking functionality 
+- integrating Google Cloud Vision API into app
+- investigating SQLite for storing additive/ingredient lists
