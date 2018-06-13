@@ -26,3 +26,11 @@ TODO: more image-processing? (dealing with skew or stretch), testing accuracy wi
 - created basic app with photo taking functionality 
 - integrating Google Cloud Vision API into app
 - investigating SQLite for storing additive/ingredient lists
+
+### June 12th
+- worked on basic string splitting of the OCR output
+
+### June 13th
+- took photos of labels for testing 
+- want to extract _just_ the ingredients list by starting to search from the word "ingredients" and stopping at a period
+- need to also ignore other characters like asterisks in the ingredients list
