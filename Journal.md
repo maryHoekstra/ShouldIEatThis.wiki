@@ -34,3 +34,7 @@ TODO: more image-processing? (dealing with skew or stretch), testing accuracy wi
 - took photos of labels for testing 
 - want to extract _just_ the ingredients list by starting to search from the word "ingredients" and stopping at a period
 - need to also ignore other characters like asterisks in the ingredients list
+
+- considering adding another machine learning component to the app using the "open food facts" dataset
+- the dataset contains thousands of food products with ingredient lists and a nutrition scores
+- we would try to predict the nutrition score of a product based on its similarity to other products in the dataset
