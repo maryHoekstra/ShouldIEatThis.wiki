@@ -42,3 +42,4 @@ TODO: more image-processing? (dealing with skew or stretch), testing accuracy wi
 ### June 14th
 - extracted ingredients list using indexing 
 - improved parsing by removing words like "contains" 
+- did some pre-processing on the Open Food Facts dataset
