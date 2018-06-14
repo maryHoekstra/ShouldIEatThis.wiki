@@ -38,3 +38,7 @@ TODO: more image-processing? (dealing with skew or stretch), testing accuracy wi
 - considering adding another machine learning component to the app using the "open food facts" dataset
 - the dataset contains thousands of food products with ingredient lists and a nutrition scores
 - we would try to predict the nutrition score of a product based on its similarity to other products in the dataset
+
+### June 14th
+- extracted ingredients list using indexing 
+- improved parsing by removing words like "contains" 
