@@ -43,3 +43,10 @@ TODO: more image-processing? (dealing with skew or stretch), testing accuracy wi
 - extracted ingredients list using indexing 
 - improved parsing by removing words like "contains" 
 - did some pre-processing on the Open Food Facts dataset
+
+### June 15th
+- cleaned up ingredient lists some more 
+- working on creating a binary vector for each food product, where each entry represents an ingredient 
+- will choose most common ingredients to be represented in this vector 
+
+potential issue: binarizer only takes ingredients it has seen from training data to create the vectors.. may result in different size vectors for training and testing?
