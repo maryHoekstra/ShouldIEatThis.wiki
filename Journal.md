@@ -50,3 +50,9 @@ TODO: more image-processing? (dealing with skew or stretch), testing accuracy wi
 - will choose most common ingredients to be represented in this vector 
 
 potential issue: binarizer only takes ingredients it has seen from training data to create the vectors.. may result in different size vectors for training and testing?
+
+### June 19th
+TODO:
+- adapt model in Keras so we can easily integrate into iOS
+- finalize app design
+- investigate similar apps and start preparing for pitch
