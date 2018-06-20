@@ -56,3 +56,17 @@ TODO:
 - adapt model in Keras so we can easily integrate into iOS
 - finalize app design
 - investigate similar apps and start preparing for pitch
+
+### June 20th
+TODO:
+- use auto-layout to adjust elements for different screen sizes 
+- handle OCR failure
+- phone testing 
+- generate test set
+- update interface to include score 
+- pre-processing
+- tune model (change size of dictionary, plot loss, etc)
+- cross-check sugar lists
+- email professor back
+
+- work on pitch and slides (tomorrow)
